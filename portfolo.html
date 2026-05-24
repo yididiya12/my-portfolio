@@ -1,0 +1,286 @@
+export default function CyberSecurityPortfolio() {
+  const skills = [
+    'Network Security',
+    'Ethical Hacking',
+    'Linux',
+    'Risk Analysis',
+    'Penetration Testing',
+    'Web Security',
+    'Database Security',
+    'Python',
+    'JavaScript',
+    'Problem Solving'
+  ];
+
+  const projects = [
+    {
+      title: 'Secure Authentication System',
+      description:
+        'A secure login and authentication platform with JWT, encryption, and role-based access control.'
+    },
+    {
+      title: 'Network Monitoring Dashboard',
+      description:
+        'Cybersecurity dashboard for monitoring suspicious network activities and system alerts.'
+    },
+    {
+      title: 'Vulnerability Scanner',
+      description:
+        'Web application vulnerability scanner designed to identify common security weaknesses.'
+    }
+  ];
+
+  return (
+    <div className="min-h-screen bg-[#050816] text-white font-sans scroll-smooth">
+      {/* NAVBAR */}
+      <nav className="sticky top-0 z-50 backdrop-blur-md bg-[#050816]/80 border-b border-cyan-500/20">
+        <div className="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+          <h1 className="text-2xl font-bold text-cyan-400">
+            Jedidiah Portfolio
+          </h1>
+
+          <div className="flex gap-6 text-gray-300">
+            <a href="#home" className="hover:text-cyan-400 transition">
+              Home
+            </a>
+            <a href="#about" className="hover:text-cyan-400 transition">
+              About
+            </a>
+            <a href="#skills" className="hover:text-cyan-400 transition">
+              Skills
+            </a>
+            <a href="#projects" className="hover:text-cyan-400 transition">
+              Projects
+            </a>
+            <a href="#contact" className="hover:text-cyan-400 transition">
+              Contact
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      {/* HERO SECTION */}
+      <section
+        id="home"
+        className="min-h-screen flex flex-col lg:flex-row items-center justify-center gap-12 px-8 lg:px-20 py-20"
+      >
+        <div className="max-w-2xl">
+          <p className="text-cyan-400 text-lg mb-3">Cybersecurity Portfolio</p>
+
+          <h1 className="text-5xl lg:text-7xl font-bold leading-tight mb-6">
+            Hi, I'm <span className="text-cyan-400">Jedidiah</span>
+          </h1>
+
+          <h2 className="text-2xl text-gray-300 mb-6">
+            Cybersecurity Analyst
+          </h2>
+
+          <p className="text-gray-400 leading-8 text-lg mb-8">
+            Passionate about protecting systems, networks, and data from cyber
+            threats. I specialize in cybersecurity, ethical hacking, and digital
+            security while continuously learning modern technologies and solving
+            real-world security challenges.
+          </p>
+
+          <div className="flex gap-4 flex-wrap">
+            <button className="bg-cyan-400 text-black font-semibold px-6 py-3 rounded-xl hover:scale-105 transition shadow-lg shadow-cyan-500/30">
+              View Portfolio
+            </button>
+
+            <button className="border border-cyan-400 text-cyan-400 px-6 py-3 rounded-xl hover:bg-cyan-400 hover:text-black transition">
+              Download CV
+            </button>
+          </div>
+
+          <div className="flex gap-5 mt-8 text-lg">
+            <a
+              href="https://github.com"
+              target="_blank"
+              className="hover:text-cyan-400 transition"
+            >
+              GitHub
+            </a>
+
+            <a
+              href="https://linkedin.com"
+              target="_blank"
+              className="hover:text-cyan-400 transition"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        {/* PROFILE IMAGE */}
+        <div className="relative">
+          <div className="absolute inset-0 rounded-full bg-cyan-400 blur-3xl opacity-30"></div>
+
+          <img
+            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1000&auto=format&fit=crop"
+            alt="Profile"
+            className="relative w-80 h-80 object-cover rounded-full border-4 border-cyan-400 shadow-2xl shadow-cyan-500/30 hover:scale-105 transition duration-500"
+          />
+        </div>
+      </section>
+
+      {/* ABOUT SECTION */}
+      <section
+        id="about"
+        className="px-8 lg:px-20 py-20 bg-[#0B1120]"
+      >
+        <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1000&auto=format&fit=crop"
+              alt="About"
+              className="w-full max-w-md rounded-3xl border border-cyan-400/30 shadow-lg shadow-cyan-500/20"
+            />
+          </div>
+
+          <div>
+            <h2 className="text-4xl font-bold text-cyan-400 mb-6">
+              About Me
+            </h2>
+
+            <p className="text-gray-300 leading-8 mb-6">
+              I am an aspiring Cybersecurity professional focused on protecting
+              digital systems and improving online security. My interests include
+              ethical hacking, penetration testing, network security, and secure
+              software development.
+            </p>
+
+            <p className="text-gray-400 leading-8">
+              I enjoy solving technical challenges, analyzing security risks,
+              and continuously learning new technologies to build safer digital
+              environments.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* SKILLS SECTION */}
+      <section id="skills" className="px-8 lg:px-20 py-20">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-4xl font-bold text-center text-cyan-400 mb-14">
+            Cybersecurity Skills
+          </h2>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {skills.map((skill, index) => (
+              <div
+                key={index}
+                className="bg-white/5 border border-cyan-500/20 rounded-2xl p-6 backdrop-blur-md hover:-translate-y-2 hover:shadow-lg hover:shadow-cyan-500/20 transition"
+              >
+                <h3 className="text-xl font-semibold text-cyan-300">
+                  {skill}
+                </h3>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* PROJECTS SECTION */}
+      <section
+        id="projects"
+        className="px-8 lg:px-20 py-20 bg-[#0B1120]"
+      >
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-4xl font-bold text-center text-cyan-400 mb-14">
+            Projects
+          </h2>
+
+          <div className="grid lg:grid-cols-3 gap-8">
+            {projects.map((project, index) => (
+              <div
+                key={index}
+                className="bg-white/5 border border-cyan-500/20 rounded-3xl p-8 backdrop-blur-lg hover:-translate-y-3 hover:shadow-2xl hover:shadow-cyan-500/20 transition duration-300"
+              >
+                <h3 className="text-2xl font-semibold text-cyan-300 mb-4">
+                  {project.title}
+                </h3>
+
+                <p className="text-gray-400 leading-7">
+                  {project.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CERTIFICATIONS SECTION */}
+      <section className="px-8 lg:px-20 py-20">
+        <div className="max-w-5xl mx-auto text-center">
+          <h2 className="text-4xl font-bold text-cyan-400 mb-10">
+            Certifications & Learning Goals
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-white/5 p-8 rounded-2xl border border-cyan-500/20">
+              <h3 className="text-2xl text-cyan-300 mb-4">
+                Current Learning
+              </h3>
+
+              <p className="text-gray-400">
+                Studying ethical hacking, penetration testing, and advanced
+                cybersecurity tools.
+              </p>
+            </div>
+
+            <div className="bg-white/5 p-8 rounded-2xl border border-cyan-500/20">
+              <h3 className="text-2xl text-cyan-300 mb-4">
+                Future Certifications
+              </h3>
+
+              <p className="text-gray-400">
+                Preparing for Security+, CEH, and advanced cybersecurity
+                certifications.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CONTACT SECTION */}
+      <section
+        id="contact"
+        className="px-8 lg:px-20 py-20 bg-[#0B1120]"
+      >
+        <div className="max-w-3xl mx-auto text-center">
+          <h2 className="text-4xl font-bold text-cyan-400 mb-6">
+            Contact Me
+          </h2>
+
+          <p className="text-gray-400 mb-10 leading-8">
+            Feel free to connect with me for collaborations, cybersecurity
+            projects, or professional opportunities.
+          </p>
+
+          <div className="flex justify-center gap-6 flex-wrap">
+            <a
+              href="https://github.com"
+              target="_blank"
+              className="bg-cyan-400 text-black px-6 py-3 rounded-xl font-semibold hover:scale-105 transition"
+            >
+              GitHub
+            </a>
+
+            <a
+              href="https://linkedin.com"
+              target="_blank"
+              className="border border-cyan-400 text-cyan-400 px-6 py-3 rounded-xl hover:bg-cyan-400 hover:text-black transition"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="text-center py-8 border-t border-cyan-500/10 text-gray-500">
+        © 2026 Jedidiah | Cybersecurity Portfolio
+      </footer>
+    </div>
+  );
+}
